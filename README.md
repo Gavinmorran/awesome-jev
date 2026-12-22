@@ -999,3 +999,10 @@ Deployment questions → Discussions; Bugs → Issues
 ## 📄 License
 ![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
 [Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
+
+
+## ✨ Contributors
+Thanks to all people who contributed to this project!
+[![Contributors](https://contrib.rocks/image?repo=Gavinmorran/awesome-jev)](https://github.com/Gavinmorran/awesome-jev/graphs/contributors)
+## 📄 License
+MIT
